@@ -43,47 +43,10 @@ Feedback on standards is particularly welcome, for which
 [the Discussions](https://github.com/ropensci/statistical-software-review-book/discussions)
 have dedicated pages for each category of standards.
 
-Submissions of statistical software for our peer-review system are currently
-handled by the following team of expert editors:
-
-```{r stats-team-list}
-#| echo: false
-#| results: 'asis'
-
-u <- "https://raw.githubusercontent.com/ropensci/roweb3/refs/heads/main/data/team/team.json"
-team <- jsonlite::read_json (u, simplifyVector = TRUE)
-stats_team <- team [which (team$stats), ]
-is_current_ed <- vapply (stats_team$roles, function (i) "editor" %in% i, logical (1L))
-is_alumnus <- ifelse (is.na (stats_team$alumnus), FALSE, stats_team$alumnus)
-stats_team <- stats_team [which (is_current_ed & !is_alumnus), ]
-
-nm <- ifelse (is.na (stats_team$url) | stats_team$url == "",
-              stats_team$name,
-              paste0 ("[", stats_team$name, "](", stats_team$url, ")"))
-aff <- ifelse (is.na (stats_team$affiliation) | stats_team$affiliation == "",
-               "",
-               paste0 (", ", stats_team$affiliation))
-cat (paste0 ("-   ", nm, aff), sep = "\n")
-```
-
-This project has developed to its current state largely through the support of
-a great advisory and editorial committee. We are grateful to all of the
-following former members:
-
--   [Ben Bolker](https://ms.mcmaster.ca/~bolker/)
-    ([\@bolkerb](https://twitter.com/bolkerb)) McMaster University, Canada
--   [Leonardo Collado-Torres](http://lcolladotor.github.io/)
-  ([\@lcolladotor](https://twitter.com/lcolladotor)), Lieber Institute for
-  Brain Development, USA
--   [Max Kuhn](http://appliedpredictivemodeling.com/)
-    ([\@topepos](https://twitter.com/topepos)), RStudio
--   [Martin Morgan](https://www.roswellpark.org/martin-morgan)
-    ([\@mt_morgan](https://twitter.com/mt_morgan)), Roswell Park Comprehensive
-    Cancer Center
--   [Stephanie Hicks](https://www.stephaniehicks.com/)
-  ([\@stephaniehicks](https://twitter.com/stephaniehicks)), Johns Hopkins
-  University, USA
--   [Paula Moraga](http://www.paulamoraga.com/), King Abdullah University of Science and Technology, Saudi Arabia
+rOpenSci’s Software Peer Review process is run by our team of dedicated
+editors and reviewers. 
+Information on the current team can be found on our [website](https://ropensci.org/software-review/).
+The current status of software peer review, can be seen on our [interactive dashboard](https://ropensci-review-tools.github.io/dashboard/).
 
 This work was largely [supported by the Sloan
 Foundation](https://ropensci.org/blog/2019/07/15/expanding-software-review/)
