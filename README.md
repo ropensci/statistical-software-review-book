@@ -1,10 +1,5 @@
 # rOpenSci Expanding Software Peer Review
 
-<!-- badges: start -->
-[![Project Status: WIP – Initial development is in progress, but there has not yet been a stable, usable release suitable for the public.](https://www.repostatus.org/badges/latest/wip.svg)](https://www.repostatus.org/#wip)
-[![GitHub Actions Workflow for commits to master](https://github.com/ropensci/statistical-software-review-book/workflows/Render-Book-from-master/badge.svg)](https://github.com/ropensci/statistical-software-review-book/actions?query=workflow%3ARender-Book-from-master)
-<!-- badges: end -->
-
 This is the source repository for rOpenSci's Statistical Software Peer Review
 book, which can be viewed at
 <https://ropensci.github.io/statistical-software-review-book>. This book is
