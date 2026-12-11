@@ -12,37 +12,12 @@ an extension of [rOpenSci Packages: Development, Maintenance, and Peer
 Review](https://devguide.ropensci.org/) book, documenting our guidelines and
 procedures for peer review of statistical software.
 
-You are invited to contribute to this project by filing suggestions as [issues
-in the book's GitHub
-repository](https://github.com/ropensci/statistical-software-review-book/issues).
-We also have a dedicated [area for discussion on the rOpenSci
-forum](https://discuss.ropensci.org/c/statistical-software-peer-review/28).
-
-For this project we are lucky to have support of a great editorial committee,
-the members of which guide the editorial process, help with outreach to
-statistical communities, vet community input, and prioritize future
-development. The editorial committee members are:
-
--   [Ben Bolker](https://ms.mcmaster.ca/~bolker/) ([\@bolkerb](https://twitter.com/bolkerb)) McMaster University, Canada
--   [Rebecca Killick](http://www.lancs.ac.uk/~killick/), Lancaster University, UK
--   [Stephanie Hicks](https://www.stephaniehicks.com/) ([\@stephaniehicks](https://twitter.com/stephaniehicks)), Johns Hopkins University, USA
--   [Paula Moraga](http://www.paulamoraga.com/), King Abdullah University of Science and Technology, Saudi Arabia
--   [Leonardo Collado-Torres](http://lcolladotor.github.io/), Lieber Institute for Brain Development, USA
--   [Toby Hocking](http://tdhock.github.io/), Northern Arizona University, USA
-
 This work is [
 supported by the Sloan Foundation](https://ropensci.org/blog/2019/07/15/expanding-software-review/)
 and is organized under an
 [R Consortium Working Group](https://www.r-consortium.org/projects/isc-working-groups).
 
 # Meta
-
-The structure of this book was derived from rOpenSci's [Blog Guidelines for
-Authors and Editors](https://github.com/ropensci-org/blog-guidance) by
-[Stefanie Butland](https://github.com/stefaniebutland) and [Maëlle
-Salmon](https://github.com/maelle), itself started using [Sean
-Kross's](https://github.com/seankross) [minimal bookdown
-example](https://github.com/seankross/bookdown-start).
 
 All of the content of this repository is licensed 
 [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/).
